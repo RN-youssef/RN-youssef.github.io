@@ -237,9 +237,9 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .site-head{position:static}
   .head-inner{display:block;padding:14px 0 12px;min-height:0}
   .site-nav{margin-top:10px;gap:0;flex-wrap:wrap}
-  .site-nav a{padding:7px 6px;font-size:.78rem}
-  .site-nav a:first-child{margin-left:-6px}
-  .site-nav .nav-mail{margin-left:4px;padding:7px 9px}
+  .site-nav a{padding:7px 3px;font-size:.78rem}
+  .site-nav a:first-child{margin-left:-3px}
+  .site-nav .nav-mail{margin-left:2px;padding:7px 6px}
   .theme-toggle{margin-left:2px}
   .theme-toggle{margin-left:4px}
   .hero{grid-template-columns:1fr;gap:32px;padding:40px 0 36px}

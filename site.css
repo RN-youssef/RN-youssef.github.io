@@ -153,6 +153,7 @@ h3{font:500 1.05rem/1.4 var(--text);letter-spacing:-.008em}
 .foot-links{display:flex;flex-wrap:wrap;gap:20px}
 .foot-links a{font:400 .8rem/1.6 var(--text);color:var(--faint);text-decoration:none;transition:color .2s}
 .foot-links a:hover{color:var(--accent)}
+.foot-credit{margin-top:16px;font:400 .8rem/1.6 var(--text);color:var(--faint)}
 .sub-head{font:500 .68rem/1.6 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:44px 0 0}
 
 /* last-child rules */

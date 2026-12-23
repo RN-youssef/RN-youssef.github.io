@@ -201,7 +201,8 @@ html[data-theme="light"]{
 html[data-theme="light"] .hero-portrait img{filter:saturate(.99) contrast(1.01)}
 
 /* ---------- theme toggle ---------- */
-.theme-toggle{display:none;align-items:center;justify-content:center;width:36px;height:36px;margin-left:6px;padding:0;border:1px solid var(--rule-strong);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;transition:border-color .2s var(--ease),color .2s var(--ease),transform .3s var(--ease)}
+.theme-toggle{position:relative;display:none;align-items:center;justify-content:center;width:34px;height:34px;margin-left:4px;padding:0;border:1px solid var(--rule-strong);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;transition:border-color .2s var(--ease),color .2s var(--ease),transform .3s var(--ease)}
+.theme-toggle::before{content:"";position:absolute;inset:-5px;border-radius:50%}
 html.js .theme-toggle{display:inline-flex}
 .theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
 .theme-toggle:active{transform:scale(.94)}
@@ -226,7 +227,7 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .site-nav a{padding:7px 9px;font-size:.8rem}
   .site-nav a:first-child{margin-left:-9px}
   .site-nav .nav-mail{margin-left:4px}
-  .theme-toggle{width:40px;height:40px;margin-left:6px}
+  .theme-toggle{margin-left:4px}
   .hero{grid-template-columns:1fr;gap:32px;padding:40px 0 36px}
   .hero h1{font-size:clamp(2.6rem,10vw,3.4rem)}
   .hero-portrait{max-width:420px}

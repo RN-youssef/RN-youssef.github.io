@@ -170,10 +170,10 @@ html.anim .reveal.in{opacity:1;transform:none}
    each placement slides in from the side, a hairline draws beside each heading,
    and a hairline of progress sits at the top. */
 
-/* ambient light: one soft radial warmth on the ground, breathing on a five second cycle (2.5s out, 2.5s back).
+/* ambient light: one soft radial warmth on the ground, breathing on a two second cycle (1s out, 1s back).
    A single fixed element, animated on opacity and transform only, so it stays
    on the compositor and never repaints on scroll. */
-.glow{position:fixed;left:50%;top:-14%;width:min(170vw,980px);height:min(170vw,980px);z-index:-1;pointer-events:none;border-radius:50%;transform:translateX(-50%) scale(1);background:radial-gradient(closest-side,rgba(236,210,164,.38),rgba(236,210,164,.13) 46%,transparent 72%);opacity:.45;will-change:opacity,transform;animation:breathe 2.5s ease-in-out infinite alternate}
+.glow{position:fixed;left:50%;top:-14%;width:min(170vw,980px);height:min(170vw,980px);z-index:-1;pointer-events:none;border-radius:50%;transform:translateX(-50%) scale(1);background:radial-gradient(closest-side,rgba(236,210,164,.38),rgba(236,210,164,.13) 46%,transparent 72%);opacity:.45;will-change:opacity,transform;animation:breathe 1s ease-in-out infinite alternate}
 html[data-theme="light"] .glow{background:radial-gradient(closest-side,rgba(226,168,88,.55),rgba(230,192,142,.24) 48%,transparent 72%)}
 @keyframes breathe{from{opacity:.34;transform:translateX(-50%) scale(.94)}to{opacity:1;transform:translateX(-50%) scale(1.08)}}
 

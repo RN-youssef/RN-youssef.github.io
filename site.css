@@ -47,7 +47,7 @@ ul,ol{margin:0;padding:0}
 .site-nav .nav-mail:hover{border-color:var(--accent);color:var(--accent)}
 
 /* ---------- type ---------- */
-.kicker{font:500 .72rem/1.45 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.kicker{font:500 .72rem/1.45 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:20px;text-wrap:balance}
 h1{font:300 clamp(3rem,6vw,5rem)/.97 var(--display);letter-spacing:-.025em;text-wrap:balance}
 h1 em{font-style:italic;font-weight:300}
 h2{font:300 clamp(1.7rem,2.9vw,2.45rem)/1.12 var(--display);letter-spacing:-.018em;text-wrap:balance}
@@ -172,6 +172,14 @@ html[data-theme="light"].scrolled .site-head{box-shadow:0 12px 28px -22px rgba(2
 .row:hover .what,.row:active .what{color:var(--accent)}
 .mail-large{cursor:copy}
 
+/* ---------- write to me ---------- */
+.write-band{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"label note arrow";align-items:baseline;gap:4px 18px;margin-top:38px;padding-top:26px;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);transition:color .2s}
+.write-band:hover{color:var(--accent)}
+.write-band:hover .write-arrow{transform:translate(3px,-3px)}
+.write-label{grid-area:label;font:300 clamp(1.35rem,2.6vw,1.9rem)/1.15 var(--display);letter-spacing:-.015em}
+.write-note{grid-area:note;color:var(--muted);font-size:.93rem;max-width:46ch}
+.write-arrow{grid-area:arrow;color:var(--accent);font-size:1.15rem;line-height:1;transition:transform .2s}
+
 /* ---------- copy note ---------- */
 .copy-note{min-height:1.5em;margin-top:12px;font:500 .7rem/1.5 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 
@@ -237,6 +245,7 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .skill-group{grid-template-columns:1fr;gap:12px}
   .contact-rows{margin-top:32px}
   .contact-row{grid-template-columns:1fr;gap:4px;padding:16px 0}
+  .write-band{grid-template-columns:1fr auto;grid-template-areas:"label arrow" "note note";gap:8px 12px;margin-top:30px}
   .site-foot{margin-top:52px}
   .foot-inner{flex-direction:column;align-items:flex-start}
 }
@@ -271,6 +280,8 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .stats{margin-bottom:10pt}
   .chips li{border-color:#bbb;color:#000}
   .mail-large{color:#000;border-bottom:0;font-size:13pt}
+  .write-band{color:#000;border-top:1px solid #cfcfcf}
+  .write-arrow{color:#000}
   a{color:#000;text-decoration:none}
   .site-foot{border-top:1px solid #cfcfcf;margin-top:14pt;padding-top:8pt}
   .foot-note{color:#333}

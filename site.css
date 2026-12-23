@@ -22,7 +22,7 @@
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:112.5%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--text);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--text);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column;position:relative;isolation:isolate}
 main{flex:1 0 auto}
 ::selection{background:var(--accent);color:var(--on-accent)}
 a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
@@ -170,6 +170,13 @@ html.anim .reveal.in{opacity:1;transform:none}
    each placement slides in from the side, a hairline draws beside each heading,
    and a hairline of progress sits at the top. */
 
+/* ambient light: one soft radial warmth on the ground, breathing slowly.
+   A single fixed element, animated on opacity and transform only, so it stays
+   on the compositor and never repaints on scroll. */
+.glow{position:fixed;left:50%;top:-14%;width:min(170vw,980px);height:min(170vw,980px);z-index:-1;pointer-events:none;border-radius:50%;transform:translateX(-50%) scale(1);background:radial-gradient(closest-side,rgba(236,210,164,.38),rgba(236,210,164,.13) 46%,transparent 72%);opacity:.45;will-change:opacity,transform;animation:breathe 13s ease-in-out infinite alternate}
+html[data-theme="light"] .glow{background:radial-gradient(closest-side,rgba(255,250,238,.92),rgba(228,198,152,.30) 48%,transparent 72%)}
+@keyframes breathe{from{opacity:.34;transform:translateX(-50%) scale(.94)}to{opacity:1;transform:translateX(-50%) scale(1.08)}}
+
 /* 5. how far down the page you are */
 .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;pointer-events:none}
 .progress i{display:block;height:100%;width:100%;background:var(--accent);opacity:.85;transform:scaleX(0);transform-origin:left;transition:transform .12s linear}
@@ -298,6 +305,7 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   html.anim .reveal:not(.in),html.anim .settle:not(.in){opacity:1;transform:none}
   h2.rule-head::before{transform:scaleX(1)}
   .progress i{transition:none}
+  .glow{animation:none;opacity:.6;transform:translateX(-50%) scale(1)}
 }
 
 /* ---------- print ---------- */
@@ -332,5 +340,6 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .foot-note{color:#333}
   html.anim .reveal:not(.in),html.anim .settle:not(.in){opacity:1!important;transform:none!important}
   .progress{display:none!important}
+  .glow{display:none!important}
   @page{margin:15mm}
 }

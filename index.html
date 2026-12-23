@@ -235,12 +235,34 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     if(meta)meta.setAttribute('content',light?'#f7f4ed':'#0a1014');
   }
   syncTheme();
+  function setTheme(next){
+    if(next==='light'){root.setAttribute('data-theme','light');}else{root.removeAttribute('data-theme');}
+    try{localStorage.setItem('theme',next);}catch(e){}
+    syncTheme();
+  }
+  function clearWash(){
+    root.style.removeProperty('--vt-x');
+    root.style.removeProperty('--vt-y');
+    root.style.removeProperty('--vt-r');
+  }
   if(btn){
-    btn.addEventListener('click',function(){
-      var light=root.getAttribute('data-theme')==='light';
-      if(light){root.removeAttribute('data-theme');}else{root.setAttribute('data-theme','light');}
-      try{localStorage.setItem('theme',light?'dark':'light');}catch(e){}
-      syncTheme();
+    btn.addEventListener('click',function(e){
+      var next=root.getAttribute('data-theme')==='light'?'dark':'light';
+      if(!document.startViewTransition||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        setTheme(next);return;
+      }
+      /* the new theme washes out from the switch: from the finger when it was
+         tapped, from the button itself when it came from the keyboard */
+      var r=btn.getBoundingClientRect();
+      var keyboard=(!e.detail||e.detail===0)||(e.clientX===0&&e.clientY===0);
+      var x=keyboard?r.left+r.width/2:e.clientX;
+      var y=keyboard?r.top+r.height/2:e.clientY;
+      var dx=Math.max(x,window.innerWidth-x),dy=Math.max(y,window.innerHeight-y);
+      root.style.setProperty('--vt-x',x+'px');
+      root.style.setProperty('--vt-y',y+'px');
+      root.style.setProperty('--vt-r',Math.round(Math.sqrt(dx*dx+dy*dy))+'px');
+      var vt=document.startViewTransition(function(){setTheme(next);});
+      vt.finished.then(clearWash,clearWash);
     });
   }
 

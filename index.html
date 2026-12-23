@@ -32,6 +32,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
 </script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"><i></i></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
@@ -56,15 +57,15 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
   <div class="shell">
     <section class="hero" id="top">
       <div>
-        <p class="kicker">Nursing specialist · Critical care and pediatrics</p>
-        <h1>RN-<em>Youssef</em></h1>
-        <p class="lede">I trained in intensive care, neurology, pediatrics and geriatrics across five hospitals and laboratories in Egypt. I am looking for a first nursing post in 2027 where I can keep learning.</p>
-        <div class="actions">
+        <p class="kicker reveal">Nursing specialist · Critical care and pediatrics</p>
+        <h1 class="reveal" style="--d:110ms">RN-<em>Youssef</em></h1>
+        <p class="lede reveal" style="--d:220ms">I trained in intensive care, neurology, pediatrics and geriatrics across five hospitals and laboratories in Egypt. I am looking for a first nursing post in 2027 where I can keep learning.</p>
+        <div class="actions reveal" style="--d:310ms">
           <a class="btn solid" href="#work">View selected work <span class="arrow" aria-hidden="true">&rarr;</span></a>
           <a class="btn" href="mailto:youseffashraf017@gmail.com">Email me</a>
         </div>
       </div>
-      <figure class="hero-portrait">
+      <figure class="hero-portrait reveal settle" style="--d:170ms">
         <img src="portrait.jpg" alt="RN-Youssef" width="720" height="960" fetchpriority="high">
         <figcaption><span>RN-Youssef</span><span>Mansoura, Egypt</span></figcaption>
       </figure>
@@ -84,8 +85,8 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     <section class="section" id="work">
       <div class="section-label">01 <span>Selected work</span></div>
       <div>
-        <div class="section-head reveal">
-          <h2>Twenty-one months in hospitals and laboratories</h2>
+        <div class="section-head">
+          <h2 class="reveal rule-head">Twenty-one months in hospitals and laboratories</h2>
         </div>
         <p class="lede reveal">Five placements in total: two intensive care units, a neurology ward, and a year drawing blood in a laboratory.</p>
         <ul class="stats reveal" style="--d:70ms">
@@ -94,7 +95,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
           <li><b data-count="4">4</b><span>clinical areas</span></li>
         </ul>
         <div class="work-list">
-          <article class="work reveal">
+          <article class="work reveal side">
             <p class="work-meta"><b>01</b><i>/</i>Intensive care<i>/</i>2 months</p>
             <div>
               <h3>Abu El-Reesh Japanese Hospital <em class="org">Cairo</em></h3>
@@ -102,7 +103,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
               <p class="tech"><span>Role</span> &middot; Intensive care trainee</p>
             </div>
           </article>
-          <article class="work reveal">
+          <article class="work reveal side">
             <p class="work-meta"><b>02</b><i>/</i>Intensive care<i>/</i>2 months</p>
             <div>
               <h3>Sherif Mokhtar Hospital <em class="org">Cairo</em></h3>
@@ -110,7 +111,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
               <p class="tech"><span>Role</span> &middot; Intensive care trainee</p>
             </div>
           </article>
-          <article class="work reveal">
+          <article class="work reveal side">
             <p class="work-meta"><b>03</b><i>/</i>Neurology<i>/</i>3 months</p>
             <div>
               <h3>Kasr El-Aini Hospital <em class="org">Cairo</em></h3>
@@ -118,7 +119,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
               <p class="tech"><span>Role</span> &middot; Neurology trainee</p>
             </div>
           </article>
-          <article class="work reveal">
+          <article class="work reveal side">
             <p class="work-meta"><b>04</b><i>/</i>Blood drawing laboratory<i>/</i>1 year</p>
             <div>
               <h3>Al-Nahas Laboratories</h3>
@@ -126,7 +127,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
               <p class="tech"><span>Role</span> &middot; Blood draw technician</p>
             </div>
           </article>
-          <article class="work reveal">
+          <article class="work reveal side">
             <p class="work-meta"><b>05</b><i>/</i>Blood drawing laboratory<i>/</i>2 months</p>
             <div>
               <h3>Bio Lab</h3>
@@ -148,8 +149,8 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     <section class="section" id="credentials">
       <div class="section-label">02 <span>Credentials</span></div>
       <div>
-        <div class="section-head reveal">
-          <h2>The record behind the placements</h2>
+        <div class="section-head">
+          <h2 class="reveal rule-head">The record behind the placements</h2>
         </div>
         <div class="rows reveal" style="--d:70ms">
           <div class="row"><p class="when">2027</p><p class="what">Nursing<span>Cairo University &middot; degree expected 2027</span></p><p class="where">Degree</p></div>
@@ -162,7 +163,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     <section class="section" id="skills">
       <div class="section-label">03 <span>Skills</span></div>
       <div>
-        <div class="section-head reveal"><h2>What I work with</h2></div>
+        <div class="section-head"><h2 class="reveal rule-head">What I work with</h2></div>
         <div class="skill-groups reveal" style="--d:70ms">
           <div class="skill-group">
             <h3>Clinical &amp; pharmaceutical<em>Medicines, first aid and the medical field</em></h3>
@@ -187,7 +188,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     <section class="section" id="contact">
       <div class="section-label">04 <span>Contact</span></div>
       <div>
-        <h2 class="reveal">Open to a first nursing post in 2027.</h2>
+        <h2 class="reveal rule-head">Open to a first nursing post in 2027.</h2>
         <p class="lede reveal" style="margin-top:14px">The quickest way to reach me is email. I reply to every message about a role, a placement, or anything else on this page.</p>
         <div class="actions reveal" style="margin-top:26px">
           <a class="btn solid" href="mailto:youseffashraf017@gmail.com">Write to me <span class="arrow" aria-hidden="true">&nearr;</span></a>
@@ -240,6 +241,24 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
       try{localStorage.setItem('theme',light?'dark':'light');}catch(e){}
       syncTheme();
     });
+  }
+
+  /* ---- scroll progress ---- */
+  var bar=document.querySelector('.progress i');
+  if(bar){
+    var queued=false;
+    var paint=function(){
+      queued=false;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      var y=window.pageYOffset||document.documentElement.scrollTop||0;
+      var p=h>0?Math.min(1,Math.max(0,y/h)):0;
+      bar.style.transform='scaleX('+p+')';
+    };
+    var ask=function(){if(!queued){queued=true;requestAnimationFrame(paint);}};
+    paint();
+    window.addEventListener('scroll',ask,{passive:true});
+    window.addEventListener('resize',ask);
+    window.addEventListener('load',paint);
   }
 
   /* ---- header tightens ---- */

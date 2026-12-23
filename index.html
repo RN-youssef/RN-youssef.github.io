@@ -245,24 +245,57 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     root.style.removeProperty('--vt-y');
     root.style.removeProperty('--vt-r');
   }
+  /* one flare of light from the switch, timed to peak as the new theme lands */
+  var bloomOn=0,bloomOff=0;
+  function bloom(x,delay){
+    root.style.setProperty('--bloom-dx',Math.round(x-window.innerWidth/2)+'px');
+    clearTimeout(bloomOn);clearTimeout(bloomOff);
+    root.classList.remove('lit');
+    void root.offsetWidth;
+    bloomOn=setTimeout(function(){
+      root.classList.add('lit');
+      bloomOff=setTimeout(function(){root.classList.remove('lit');},700);
+    },delay);
+  }
   if(btn){
+    var wanted=null,activeVT=null;
     btn.addEventListener('click',function(e){
-      var next=root.getAttribute('data-theme')==='light'?'dark':'light';
-      if(!document.startViewTransition||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-        setTheme(next);return;
-      }
-      /* the new theme washes out from the switch: from the finger when it was
-         tapped, from the button itself when it came from the keyboard */
+      /* the wanted theme lives in a variable, so a second quick tap still lands
+         correctly even if the browser skips the first transition */
+      var current=wanted||(root.getAttribute('data-theme')==='light'?'light':'dark');
+      wanted=current==='light'?'dark':'light';
+      /* the switch is the origin for both the wash and the flare: the finger
+         when it was tapped, the button itself when it came from the keyboard */
       var r=btn.getBoundingClientRect();
       var keyboard=(!e.detail||e.detail===0)||(e.clientX===0&&e.clientY===0);
       var x=keyboard?r.left+r.width/2:e.clientX;
       var y=keyboard?r.top+r.height/2:e.clientY;
+      if(reduce){setTheme(wanted);return;}
+      if(!document.startViewTransition){setTheme(wanted);bloom(x,0);return;}
+      /* a second quick tap must not stack a second reveal: finish the one in
+         flight, land the new theme at once, and let the flare answer it */
+      if(activeVT){
+        try{activeVT.skipTransition();}catch(err){}
+        activeVT=null;
+        setTheme(wanted);
+        clearWash();
+        bloom(x,0);
+        return;
+      }
       var dx=Math.max(x,window.innerWidth-x),dy=Math.max(y,window.innerHeight-y);
       root.style.setProperty('--vt-x',x+'px');
       root.style.setProperty('--vt-y',y+'px');
       root.style.setProperty('--vt-r',Math.round(Math.sqrt(dx*dx+dy*dy))+'px');
-      var vt=document.startViewTransition(function(){setTheme(next);});
-      vt.finished.then(clearWash,clearWash);
+      var intent=wanted;
+      var vt=document.startViewTransition(function(){setTheme(intent);});
+      activeVT=vt;
+      /* safety: if the browser never finishes the transition, stop treating it
+         as active rather than leaving the switch stuck on the fast path */
+      var guard=setTimeout(function(){if(activeVT===vt)activeVT=null;},1600);
+      var done=function(){clearTimeout(guard);if(activeVT===vt)activeVT=null;clearWash();};
+      vt.finished.then(done,done);
+      vt.updateCallbackDone.catch(function(){setTheme(intent);});
+      bloom(x,300);
     });
   }
 

@@ -258,6 +258,18 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   to{clip-path:circle(var(--vt-r,160vmax) at var(--vt-x,50%) var(--vt-y,50%))}
 }
 
+/* and then one flare of light from the switch, so the whole page answers:
+   a second radial inside the glow that blooms once and fades, leaving the
+   breathing underneath untouched */
+.glow::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(1);background:radial-gradient(closest-side,rgba(236,210,164,.55),rgba(236,210,164,.16) 46%,transparent 72%)}
+html[data-theme="light"] .glow::after{background:radial-gradient(closest-side,rgba(226,168,88,.62),rgba(230,192,142,.26) 48%,transparent 72%)}
+html.lit .glow::after{animation:bloom 700ms cubic-bezier(.22,1,.36,1) both}
+@keyframes bloom{
+  0%{opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(.92)}
+  30%{opacity:.95;transform:translateX(var(--bloom-dx,0px)) scale(1.1)}
+  100%{opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(1.28)}
+}
+
 /* ---------- responsive ---------- */
 @media(max-width:820px){
   .site-nav{flex-wrap:wrap}
@@ -317,6 +329,7 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   .progress i{transition:none}
   .glow{animation:none;opacity:.6;transform:translateX(-50%) scale(1)}
   ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+  html.lit .glow::after{animation:none!important;opacity:0}
 }
 
 /* ---------- print ---------- */

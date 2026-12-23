@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RN-Youssef</title>
 <meta name="description" content="Nursing at Cairo University, 2027. Clinical training in intensive care, neurology, pediatrics and geriatrics across five hospitals and laboratories in Egypt.">
-<meta name="theme-color" content="#0a1014">
+<meta name="theme-color" content="#0a1014" id="meta-theme">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RN-Youssef">
 <meta property="og:description" content="Nursing at Cairo University, 2027. Clinical training in intensive care, neurology, pediatrics and geriatrics across five hospitals and laboratories in Egypt.">
@@ -21,7 +21,10 @@
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
-<script>document.documentElement.classList.add('js','anim')</script>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','light');}catch(e){}})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,6 +38,10 @@
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a class="nav-mail" href="mailto:youseffashraf017@gmail.com">Email</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme" title="Theme">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z"/></svg>
+      </button>
     </nav>
   </div>
 </header>
@@ -59,7 +66,7 @@
   </div>
 
   <div class="shell">
-    <dl class="proof">
+    <dl class="proof reveal">
       <div><dt>Degree</dt><dd>Nursing<span>Cairo University &middot; expected 2027</span></dd></div>
       <div><dt>Clinical training</dt><dd>21 months<span>Five hospitals and laboratories</span></dd></div>
       <div><dt>Based in</dt><dd>Mansoura, Egypt<span>Dakahlia</span></dd></div>
@@ -71,8 +78,8 @@
     <section class="section" id="about">
       <div class="section-label">01 <span>About</span></div>
       <div>
-        <div class="section-head"><h2>Care, learned on the ward</h2></div>
-        <div class="about-grid">
+        <div class="section-head reveal"><h2>Care, learned on the ward</h2></div>
+        <div class="about-grid reveal" style="--d:90ms">
           <div class="prose">
             <p>I trained as a nurse at Cairo University, where my degree is expected in 2027. Most of what I know about care I learned in rooms that were already busy: an intensive care unit at Abu El-Reesh Japanese Hospital, a neurology ward at Kasr El-Aini, and a year at the bench in a blood-drawing laboratory.</p>
             <p>The work suits me. I would rather do one thing properly than three things at once, and I keep my attention on the person in front of me, whether that is a patient, a customer or someone on the phone. That habit started in the placements. It held up on a sales floor, at a pharmacy counter and on a call center line.</p>
@@ -91,14 +98,14 @@
     <section class="section" id="training">
       <div class="section-label">02 <span>Clinical training</span></div>
       <div>
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2>Twenty-one months in hospitals and laboratories</h2>
           <p class="lede">Five placements in total: two intensive care units, a neurology ward, and a year drawing blood in a laboratory.</p>
         </div>
-        <ul class="stats">
-          <li><b>21</b><span>months training</span></li>
-          <li><b>5</b><span>placements</span></li>
-          <li><b>4</b><span>clinical areas</span></li>
+        <ul class="stats reveal" style="--d:70ms">
+          <li><b data-count="21">21</b><span>months training</span></li>
+          <li><b data-count="5">5</b><span>placements</span></li>
+          <li><b data-count="4">4</b><span>clinical areas</span></li>
         </ul>
         <div class="work-list">
           <article class="work reveal">
@@ -133,11 +140,11 @@
     <section class="section" id="work">
       <div class="section-label">03 <span>Work</span></div>
       <div>
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2>Three years and three months of work</h2>
           <p class="lede">Sales, a pharmacy counter, a call center and a kitchen, mostly in Mansoura.</p>
         </div>
-        <div class="rows">
+        <div class="rows reveal" style="--d:80ms">
           <div class="row"><p class="when">2 months</p><p class="what">Trainee pharmacy assistant<span>Pharmacy counter</span></p></div>
           <div class="row"><p class="when">1 year 8 months</p><p class="what">Sales representative<span>Mansoura, Egypt</span></p></div>
           <div class="row"><p class="when">1 year 2 months</p><p class="what">Call center agent<span>Al Abdul Latif Al-Tarshoubi Company</span></p></div>
@@ -149,8 +156,8 @@
     <section class="section" id="skills">
       <div class="section-label">04 <span>Skills</span></div>
       <div>
-        <div class="section-head"><h2>What I can do</h2></div>
-        <div class="skill-groups">
+        <div class="section-head reveal"><h2>What I can do</h2></div>
+        <div class="skill-groups reveal" style="--d:80ms">
           <div class="skill-group">
             <h3>Clinical &amp; pharmaceutical<em>Medicines, first aid and the medical field</em></h3>
             <ul class="chips"><li class="core">Medicines</li><li class="core">First aid</li><li>Pharmaceutical companies</li><li>Medical fields</li></ul>
@@ -174,12 +181,13 @@
     <section class="section" id="contact">
       <div class="section-label">05 <span>Contact</span></div>
       <div>
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2>Open to a first nursing post in 2027.</h2>
           <p class="lede">For a role, a placement, or a question about anything on this page, email is the fastest way to reach me.</p>
         </div>
-        <a class="mail-large" href="mailto:youseffashraf017@gmail.com">youseffashraf017@gmail.com</a>
-        <dl class="contact-rows">
+        <a class="mail-large" href="mailto:youseffashraf017@gmail.com" data-copy="youseffashraf017@gmail.com" title="Tap to copy">youseffashraf017@gmail.com</a>
+        <p class="copy-note" id="copy-note" aria-live="polite"></p>
+        <dl class="contact-rows reveal" style="--d:80ms">
           <div class="contact-row"><dt>Phone</dt><dd><a href="tel:+201096143582">+20 109 614 3582</a></dd></div>
           <div class="contact-row"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/youssef-ashraf-562752371">linkedin.com/in/youssef-ashraf-562752371</a></dd></div>
           <div class="contact-row"><dt>Location</dt><dd>Sandoub, Mansoura, Dakahlia, Egypt</dd></div>
@@ -196,17 +204,104 @@
     <p class="foot-note">Mansoura, Egypt</p>
   </div>
 </footer>
-
 <script>
 (function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
-    els.forEach(function(e){e.classList.add('in')});return;
+  var root=document.documentElement;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canIO='IntersectionObserver' in window;
+
+  /* ---- theme ---- */
+  var btn=document.querySelector('[data-theme-toggle]'),meta=document.getElementById('meta-theme');
+  function syncTheme(){
+    var light=root.getAttribute('data-theme')==='light';
+    if(btn){
+      btn.setAttribute('aria-pressed',light?'true':'false');
+      btn.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');
+      btn.title=light?'Switch to dark theme':'Switch to light theme';
+    }
+    if(meta)meta.setAttribute('content',light?'#f7f4ed':'#0a1014');
   }
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})
-  },{rootMargin:'0px 0px -8% 0px',threshold:.12});
-  els.forEach(function(e){io.observe(e)});
+  syncTheme();
+  if(btn){
+    btn.addEventListener('click',function(){
+      var light=root.getAttribute('data-theme')==='light';
+      if(light){root.removeAttribute('data-theme');}else{root.setAttribute('data-theme','light');}
+      try{localStorage.setItem('theme',light?'dark':'light');}catch(e){}
+      syncTheme();
+    });
+  }
+
+  /* ---- header tightens ---- */
+  var head=document.querySelector('.site-head');
+  if(head){
+    var onScroll=function(){root.classList.toggle('scrolled',(window.pageYOffset||document.documentElement.scrollTop)>18)};
+    onScroll();
+    window.addEventListener('scroll',onScroll,{passive:true});
+  }
+
+  /* ---- reveal + count up ---- */
+  if(canIO&&!reduce){
+    root.classList.add('anim');
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{rootMargin:'0px 0px -6% 0px',threshold:.1});
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(el){io.observe(el)});
+
+    var counted=new WeakSet();
+    function countUp(el){
+      if(counted.has(el))return; counted.add(el);
+      var target=parseInt(el.getAttribute('data-count'),10);
+      if(isNaN(target))return;
+      var t0=null,dur=850,done=false;
+      function finish(){if(!done){done=true;el.textContent=String(target);}}
+      setTimeout(finish,1600);
+      function step(ts){
+        if(done)return;
+        if(t0===null)t0=ts;
+        var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);
+        el.textContent=String(Math.round(target*e));
+        if(p<1){requestAnimationFrame(step);}else{finish();}
+      }
+      requestAnimationFrame(step);
+    }
+    var nio=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){countUp(en.target);nio.unobserve(en.target);}
+      });
+    },{threshold:.6});
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count]'),function(el){nio.observe(el)});
+  }
+
+  /* ---- current section in the nav ---- */
+  var navLinks=document.querySelectorAll('.site-nav a[href^="#"]');
+  var secs=document.querySelectorAll('main section[id]');
+  if(canIO&&secs.length&&navLinks.length){
+    var byId={};
+    Array.prototype.forEach.call(navLinks,function(a){byId[a.getAttribute('href').slice(1)]=a});
+    var sio=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          Array.prototype.forEach.call(navLinks,function(a){a.removeAttribute('aria-current')});
+          var l=byId[en.target.id]; if(l)l.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+    Array.prototype.forEach.call(secs,function(s){sio.observe(s)});
+  }
+
+  /* ---- copy the email ---- */
+  var mail=document.querySelector('[data-copy]'),note=document.getElementById('copy-note'),t;
+  if(mail&&note&&navigator.clipboard&&navigator.clipboard.writeText){
+    mail.addEventListener('click',function(e){
+      e.preventDefault();
+      navigator.clipboard.writeText(mail.getAttribute('data-copy')).then(function(){
+        note.textContent='Copied to clipboard';
+        clearTimeout(t);t=setTimeout(function(){note.textContent='';},2000);
+      }).catch(function(){window.location.href=mail.getAttribute('href');});
+    });
+  }
 })();
 </script>
 </body>

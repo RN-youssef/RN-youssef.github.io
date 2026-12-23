@@ -33,10 +33,10 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
   <div class="shell head-inner">
     <a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>RN-Youssef</a>
     <nav class="site-nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#training">Training</a>
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-li" href="https://www.linkedin.com/in/youssef-ashraf-562752371">LinkedIn<span class="sr-only"> profile</span></a>
       <a class="nav-mail" href="mailto:youseffashraf017@gmail.com">Email</a>
       <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme" title="Theme">
         <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
@@ -54,8 +54,8 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
         <h1>RN-<em>Youssef</em></h1>
         <p class="lede">I trained in intensive care, neurology, pediatrics and geriatrics across five hospitals and laboratories in Egypt. I am looking for a first nursing post in 2027 where I can keep learning.</p>
         <div class="actions">
-          <a class="btn solid" href="mailto:youseffashraf017@gmail.com">Email me <span class="arrow" aria-hidden="true">&rarr;</span></a>
-          <a class="btn" href="#training">Clinical training</a>
+          <a class="btn solid" href="#work">View selected work <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="btn" href="mailto:youseffashraf017@gmail.com">Email me</a>
         </div>
       </div>
       <figure class="hero-portrait">
@@ -75,33 +75,13 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
 
   <div class="shell">
 
-    <section class="section" id="about">
-      <div class="section-label">01 <span>About</span></div>
-      <div>
-        <div class="section-head reveal"><h2>Care, learned on the ward</h2></div>
-        <div class="about-grid reveal" style="--d:90ms">
-          <div class="prose">
-            <p>I trained as a nurse at Cairo University, where my degree is expected in 2027. Most of what I know about care I learned in rooms that were already busy: an intensive care unit at Abu El-Reesh Japanese Hospital, a neurology ward at Kasr El-Aini, and a year at the bench in a blood-drawing laboratory.</p>
-            <p>The work suits me. I would rather do one thing properly than three things at once, and I keep my attention on the person in front of me, whether that is a patient, a customer or someone on the phone. That habit started in the placements. It held up on a sales floor, at a pharmacy counter and on a call center line.</p>
-            <p>I am looking for a first post in 2027 where I can keep learning: a hospital ward, an intensive care unit, or a clinical team that wants someone who turns up, pays attention and does not rush.</p>
-          </div>
-          <ul class="fact-list">
-            <li><span>Based in</span>Sandoub, Mansoura, Dakahlia</li>
-            <li><span>Degree</span>Nursing, Cairo University, 2027</li>
-            <li><span>Languages</span>Arabic, English, German</li>
-            <li><span>References</span>Available on request</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="training">
-      <div class="section-label">02 <span>Clinical training</span></div>
+    <section class="section" id="work">
+      <div class="section-label">01 <span>Selected work</span></div>
       <div>
         <div class="section-head reveal">
           <h2>Twenty-one months in hospitals and laboratories</h2>
-          <p class="lede">Five placements in total: two intensive care units, a neurology ward, and a year drawing blood in a laboratory.</p>
         </div>
+        <p class="lede reveal">Five placements in total: two intensive care units, a neurology ward, and a year drawing blood in a laboratory.</p>
         <ul class="stats reveal" style="--d:70ms">
           <li><b data-count="21">21</b><span>months training</span></li>
           <li><b data-count="5">5</b><span>placements</span></li>
@@ -110,54 +90,74 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
         <div class="work-list">
           <article class="work reveal">
             <p class="work-meta"><b>01</b><i>/</i>Intensive care<i>/</i>2 months</p>
-            <h3>Abu El-Reesh Japanese Hospital <em class="org">Cairo</em></h3>
-            <p class="work-desc">Two months in the intensive care unit. This is where I learned how fast a room can change, and how much of the job is noticing.</p>
+            <div>
+              <h3>Abu El-Reesh Japanese Hospital <em class="org">Cairo</em></h3>
+              <p class="work-desc">Two months in the intensive care unit. This is where I learned how fast a room can change, and how much of the job is noticing.</p>
+              <p class="tech"><span>Role</span> &middot; Intensive care trainee</p>
+            </div>
           </article>
           <article class="work reveal">
             <p class="work-meta"><b>02</b><i>/</i>Intensive care<i>/</i>2 months</p>
-            <h3>Sherif Mokhtar Hospital <em class="org">Cairo</em></h3>
-            <p class="work-desc">A second intensive care unit, two months, in a hospital with a different rhythm and a different team.</p>
+            <div>
+              <h3>Sherif Mokhtar Hospital <em class="org">Cairo</em></h3>
+              <p class="work-desc">A second intensive care unit, two months, in a hospital with a different rhythm and a different team.</p>
+              <p class="tech"><span>Role</span> &middot; Intensive care trainee</p>
+            </div>
           </article>
           <article class="work reveal">
             <p class="work-meta"><b>03</b><i>/</i>Neurology<i>/</i>3 months</p>
-            <h3>Kasr El-Aini Hospital <em class="org">Cairo</em></h3>
-            <p class="work-desc">Three months on a neurology ward, quieter than intensive care and more exact: small differences matter, and they have to be written down.</p>
+            <div>
+              <h3>Kasr El-Aini Hospital <em class="org">Cairo</em></h3>
+              <p class="work-desc">Three months on a neurology ward, quieter than intensive care and more exact: small differences matter, and they have to be written down.</p>
+              <p class="tech"><span>Role</span> &middot; Neurology trainee</p>
+            </div>
           </article>
           <article class="work reveal">
             <p class="work-meta"><b>04</b><i>/</i>Blood drawing laboratory<i>/</i>1 year</p>
-            <h3>Al-Nahas Laboratories</h3>
-            <p class="work-desc">A year as a blood draw technician, the longest of the five placements, and the one that taught me to do a single thing carefully.</p>
+            <div>
+              <h3>Al-Nahas Laboratories</h3>
+              <p class="work-desc">A year as a blood draw technician, the longest of the five placements, and the one that taught me to do a single thing carefully.</p>
+              <p class="tech"><span>Role</span> &middot; Blood draw technician</p>
+            </div>
           </article>
           <article class="work reveal">
             <p class="work-meta"><b>05</b><i>/</i>Blood drawing laboratory<i>/</i>2 months</p>
-            <h3>Bio Lab</h3>
-            <p class="work-desc">Two months in a laboratory, learning the part of care that happens before the ward.</p>
+            <div>
+              <h3>Bio Lab</h3>
+              <p class="work-desc">Two months in a laboratory, learning the part of care that happens before the ward.</p>
+              <p class="tech"><span>Role</span> &middot; Laboratory trainee</p>
+            </div>
           </article>
+        </div>
+        <h3 class="sub-head reveal">Other work</h3>
+        <div class="rows reveal">
+          <div class="row"><p class="when">1 year 8 months</p><p class="what">Sales representative<span>Mansoura, Egypt</span></p><p class="where">Sales</p></div>
+          <div class="row"><p class="when">1 year 2 months</p><p class="what">Call center agent<span>Al Abdul Latif Al-Tarshoubi Company</span></p><p class="where">Call center</p></div>
+          <div class="row"><p class="when">2 months</p><p class="what">Trainee pharmacy assistant<span>Pharmacy counter</span></p><p class="where">Pharmacy</p></div>
+          <div class="row"><p class="when">3 months</p><p class="what">Chef<span>Mansoura, Egypt</span></p><p class="where">Kitchen</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="work">
-      <div class="section-label">03 <span>Work</span></div>
+    <section class="section" id="credentials">
+      <div class="section-label">02 <span>Credentials</span></div>
       <div>
         <div class="section-head reveal">
-          <h2>Three years and three months of work</h2>
-          <p class="lede">Sales, a pharmacy counter, a call center and a kitchen, mostly in Mansoura.</p>
+          <h2>The record behind the placements</h2>
         </div>
-        <div class="rows reveal" style="--d:80ms">
-          <div class="row"><p class="when">2 months</p><p class="what">Trainee pharmacy assistant<span>Pharmacy counter</span></p></div>
-          <div class="row"><p class="when">1 year 8 months</p><p class="what">Sales representative<span>Mansoura, Egypt</span></p></div>
-          <div class="row"><p class="when">1 year 2 months</p><p class="what">Call center agent<span>Al Abdul Latif Al-Tarshoubi Company</span></p></div>
-          <div class="row"><p class="when">3 months</p><p class="what">Chef<span>Mansoura, Egypt</span></p></div>
+        <div class="rows reveal" style="--d:70ms">
+          <div class="row"><p class="when">2027</p><p class="what">Nursing<span>Cairo University &middot; degree expected 2027</span></p><p class="where">Degree</p></div>
+          <div class="row"><p class="when">21 months</p><p class="what">Clinical training<span>Intensive care, neurology and blood drawing</span></p><p class="where">Training</p></div>
+          <div class="row"><p class="when">On request</p><p class="what">References<span>From the hospitals and laboratories above</span></p><p class="where">Contact</p></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="skills">
-      <div class="section-label">04 <span>Skills</span></div>
+      <div class="section-label">03 <span>Skills</span></div>
       <div>
-        <div class="section-head reveal"><h2>What I can do</h2></div>
-        <div class="skill-groups reveal" style="--d:80ms">
+        <div class="section-head reveal"><h2>What I work with</h2></div>
+        <div class="skill-groups reveal" style="--d:70ms">
           <div class="skill-group">
             <h3>Clinical &amp; pharmaceutical<em>Medicines, first aid and the medical field</em></h3>
             <ul class="chips"><li class="core">Medicines</li><li class="core">First aid</li><li>Pharmaceutical companies</li><li>Medical fields</li></ul>
@@ -179,24 +179,15 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
     </section>
 
     <section class="section" id="contact">
-      <div class="section-label">05 <span>Contact</span></div>
+      <div class="section-label">04 <span>Contact</span></div>
       <div>
-        <div class="section-head reveal">
-          <h2>Open to a first nursing post in 2027.</h2>
-          <p class="lede">The quickest way to reach me is email. I reply to every message about a role, a placement, or anything else on this page.</p>
+        <h2 class="reveal">Open to a first nursing post in 2027.</h2>
+        <p class="lede reveal" style="margin-top:14px">The quickest way to reach me is email. I reply to every message about a role, a placement, or anything else on this page.</p>
+        <div class="actions reveal" style="margin-top:26px">
+          <a class="btn solid" href="mailto:youseffashraf017@gmail.com">Write to me <span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/youssef-ashraf-562752371">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+          <a class="btn" href="tel:+201096143582">Call <span aria-hidden="true">&nearr;</span></a>
         </div>
-        <a class="mail-large" href="mailto:youseffashraf017@gmail.com" data-copy="youseffashraf017@gmail.com" title="Tap to copy">youseffashraf017@gmail.com</a>
-        <p class="copy-note" id="copy-note" aria-live="polite"></p>
-        <dl class="contact-rows reveal" style="--d:80ms">
-          <div class="contact-row"><dt>Phone</dt><dd><a href="tel:+201096143582">+20 109 614 3582</a></dd></div>
-          <div class="contact-row"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/youssef-ashraf-562752371">linkedin.com/in/youssef-ashraf-562752371</a></dd></div>
-          <div class="contact-row"><dt>Location</dt><dd>Sandoub, Mansoura, Dakahlia, Egypt</dd></div>
-        </dl>
-        <a class="write-band reveal" href="mailto:youseffashraf017@gmail.com?subject=Hello%20RN-Youssef">
-          <span class="write-label">Write to me</span>
-          <span class="write-note">Opens your mail app with my address already in it. Say whatever you want to ask.</span>
-          <span class="write-arrow" aria-hidden="true">&nearr;</span>
-        </a>
       </div>
     </section>
 
@@ -205,7 +196,12 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
 
 <footer class="site-foot">
   <div class="shell foot-inner">
-    <p class="foot-note">&copy; 2026 &middot; by/Youssef</p>
+    <p class="foot-note">&copy; 2026 by/Youssef</p>
+    <nav class="foot-links" aria-label="Elsewhere">
+      <a href="mailto:youseffashraf017@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/youssef-ashraf-562752371">LinkedIn</a>
+      <a href="tel:+201096143582">Phone</a>
+    </nav>
   </div>
 </footer>
 <script>

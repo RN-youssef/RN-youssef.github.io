@@ -258,16 +258,16 @@ html[data-theme="light"] .theme-toggle .i-sun{display:none}
   to{clip-path:circle(var(--vt-r,160vmax) at var(--vt-x,50%) var(--vt-y,50%))}
 }
 
-/* and then one flare of light from the switch, so the whole page answers:
-   a second radial inside the glow that blooms once and fades, leaving the
-   breathing underneath untouched */
-.glow::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(1);background:radial-gradient(closest-side,rgba(236,210,164,.55),rgba(236,210,164,.16) 46%,transparent 72%)}
-html[data-theme="light"] .glow::after{background:radial-gradient(closest-side,rgba(226,168,88,.62),rgba(230,192,142,.26) 48%,transparent 72%)}
-html.lit .glow::after{animation:bloom 700ms cubic-bezier(.22,1,.36,1) both}
+/* and then one flare of light from the switch, so the whole page answers.
+   Its own fixed layer, so the flare is not dimmed by the breathing glow under
+   it; opacity and transform only, so it stays on the compositor. */
+.flare{position:fixed;left:50%;top:-14%;width:min(170vw,980px);height:min(170vw,980px);z-index:-1;pointer-events:none;border-radius:50%;opacity:0;will-change:opacity,transform;transform:translateX(calc(-50% + var(--bloom-dx,0px))) scale(1);background:radial-gradient(closest-side,rgba(242,216,170,.62),rgba(238,208,158,.20) 46%,transparent 72%)}
+html[data-theme="light"] .flare{background:radial-gradient(closest-side,rgba(230,172,92,.70),rgba(232,196,146,.28) 48%,transparent 72%)}
+html.lit .flare{animation:bloom 700ms cubic-bezier(.22,1,.36,1) both}
 @keyframes bloom{
-  0%{opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(.92)}
-  30%{opacity:.95;transform:translateX(var(--bloom-dx,0px)) scale(1.1)}
-  100%{opacity:0;transform:translateX(var(--bloom-dx,0px)) scale(1.28)}
+  0%{opacity:0;transform:translateX(calc(-50% + var(--bloom-dx,0px))) scale(.90)}
+  30%{opacity:.92;transform:translateX(calc(-50% + var(--bloom-dx,0px))) scale(1.06)}
+  100%{opacity:0;transform:translateX(calc(-50% + var(--bloom-dx,0px))) scale(1.22)}
 }
 
 /* ---------- responsive ---------- */
@@ -329,7 +329,7 @@ html.lit .glow::after{animation:bloom 700ms cubic-bezier(.22,1,.36,1) both}
   .progress i{transition:none}
   .glow{animation:none;opacity:.6;transform:translateX(-50%) scale(1)}
   ::view-transition-old(root),::view-transition-new(root){animation:none!important}
-  html.lit .glow::after{animation:none!important;opacity:0}
+  html.lit .flare{animation:none!important;opacity:0}
 }
 
 /* ---------- print ---------- */
@@ -364,6 +364,6 @@ html.lit .glow::after{animation:bloom 700ms cubic-bezier(.22,1,.36,1) both}
   .foot-note{color:#333}
   html.anim .reveal:not(.in),html.anim .settle:not(.in){opacity:1!important;transform:none!important}
   .progress{display:none!important}
-  .glow{display:none!important}
+  .glow,.flare{display:none!important}
   @page{margin:15mm}
 }

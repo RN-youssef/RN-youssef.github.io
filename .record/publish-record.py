@@ -123,10 +123,18 @@ def main():
 
     token = token_file(args.token_file)
     message = "Update the counts on the record (%s)" % numbers["updated"]
-    for step in (["add", "record.json"], ["commit", "-m", message]):
-        done = git(args.repo, step, token)
-        if done.returncode != 0:
-            sys.exit("git %s failed:\n%s\n%s" % (" ".join(step), done.stdout, done.stderr))
+    added = git(args.repo, ["add", "record.json"], token)
+    if added.returncode != 0:
+        sys.exit("git add failed:\n%s\n%s" % (added.stdout, added.stderr))
+
+    staged = git(args.repo, ["diff", "--cached", "--quiet"], token)
+    if staged.returncode == 0:
+        print("record.json already matches the record: nothing to publish.")
+        return
+
+    done = git(args.repo, ["commit", "-m", message], token)
+    if done.returncode != 0:
+        sys.exit("git commit failed:\n%s\n%s" % (done.stdout, done.stderr))
     pushed = git(args.repo, ["push", "origin", "HEAD:main"], token)
     if pushed.returncode != 0:
         sys.exit("git push failed:\n%s\n%s" % (pushed.stdout, pushed.stderr))

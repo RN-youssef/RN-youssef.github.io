@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-25",
-  "clinicalMonths": 21,
-  "clinicalPlacements": 5,
-  "clinicalAreas": 3,
-  "hoursLogged": 0,
-  "daysOnRecord": null,
-  "yearsOnRecord": null,
+  "clinicalMonths": 27,
+  "clinicalPlacements": 6,
+  "clinicalAreas": 4,
+  "hoursLogged": 14.5,
+  "daysOnRecord": 5,
+  "yearsOnRecord": 0.0,
   "phonesMonths": 14,
   "salesMonths": 20
 }

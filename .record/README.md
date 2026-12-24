@@ -1,7 +1,7 @@
 # record.json
 
 The counts on this site come from Youssef's private record page
-(`https://files.instinct.com/qskrollo26c7-rn-youssef-record`). That page is his;
+(the private File `file-01MAJ7WJR4HRSVYBXXY3V6NRF4`). That page is his;
 this file is the only thing that leaves it, and it holds summary numbers only.
 
 - `record.js` reads `record.json` and writes the numbers into the pages.

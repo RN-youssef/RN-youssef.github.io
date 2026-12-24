@@ -77,7 +77,7 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
   <div class="shell">
     <dl class="proof reveal">
       <div><dt>Degree</dt><dd>Nursing<span>Cairo University &middot; expected 2027</span></dd></div>
-      <div><dt>Clinical training</dt><dd>21 months<span>Five hospitals and laboratories</span></dd></div>
+      <div><dt>Clinical training</dt><dd data-record="clinicalMonths" data-record-unit="months" data-record-one="month">21 months<span>Five hospitals and laboratories</span></dd></div>
       <div><dt>Based in</dt><dd>Mansoura, Egypt<span>Dakahlia</span></dd></div>
     </dl>
   </div>
@@ -92,8 +92,8 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
         </div>
         <p class="lede reveal">Five placements in total: two intensive care units, a neurology ward, and a year drawing blood in a laboratory.</p>
         <ul class="stats reveal" style="--d:70ms">
-          <li><b data-count="21">21</b><span>months training</span></li>
-          <li><b data-count="5">5</b><span>placements</span></li>
+          <li><b data-count="21" data-record="clinicalMonths">21</b><span>months training</span></li>
+          <li><b data-count="5" data-record="clinicalPlacements">5</b><span>placements</span></li>
           <li><b data-count="4">4</b><span>clinical areas</span></li>
         </ul>
         <div class="work-list">
@@ -156,7 +156,9 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
         </div>
         <div class="rows reveal" style="--d:70ms">
           <div class="row"><p class="when">2027</p><p class="what">Nursing<span>Cairo University &middot; degree expected 2027</span></p><p class="where">Degree</p></div>
-          <div class="row"><p class="when">21 months</p><p class="what">Clinical training<span>Intensive care, neurology and blood drawing</span></p><p class="where">Training</p></div>
+          <div class="row"><p class="when" data-record="clinicalMonths" data-record-unit="months" data-record-one="month">21 months</p><p class="what">Clinical training<span>Intensive care, neurology and blood drawing</span></p><p class="where">Training</p></div>
+          <div class="row" data-record-hide hidden style="display:none"><p class="when" data-record="hoursLogged" data-record-unit="h" data-record-min="1">0 h</p><p class="what">Hours logged<span>Counted from my own record</span></p><p class="where">Training</p></div>
+          <div class="row" data-record-hide hidden style="display:none"><p class="when" data-record="daysOnRecord" data-record-unit="days" data-record-one="day" data-record-min="1">0 days</p><p class="what">Days on record<span>Since the first entry</span></p><p class="where">Training</p></div>
           <div class="row"><p class="when">On request</p><p class="what">References<span>From the hospitals and laboratories above</span></p><p class="where">Contact</p></div>
         </div>
       </div>
@@ -391,5 +393,6 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
   }
 })();
 </script>
+<script src="/record.js" defer></script>
 </body>
 </html>

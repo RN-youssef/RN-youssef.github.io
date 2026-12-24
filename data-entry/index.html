@@ -93,8 +93,8 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
         <p class="lede reveal">I have not held a post with data entry in the title yet. What I have done is keep records in every job I have had: customer details on the phones, orders in sales, and sample logs in a laboratory where a mis-entered detail was not a small mistake.</p>
         <ul class="stats reveal" style="--d:70ms">
           <li><b data-count="3">3</b><span>languages</span></li>
-          <li><b data-count="14">14</b><span>months on the phones</span></li>
-          <li><b data-count="20">20</b><span>months in sales</span></li>
+          <li><b data-count="14" data-record="phonesMonths">14</b><span>months on the phones</span></li>
+          <li><b data-count="20" data-record="salesMonths">20</b><span>months in sales</span></li>
         </ul>
         <div class="work-list">
           <article class="work reveal side">
@@ -418,5 +418,6 @@ try{if(localStorage.getItem('theme')==='light')d.setAttribute('data-theme','ligh
   }
 })();
 </script>
+<script src="/record.js" defer></script>
 </body>
 </html>
